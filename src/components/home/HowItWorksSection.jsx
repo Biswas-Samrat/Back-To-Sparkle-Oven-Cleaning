@@ -9,7 +9,7 @@
 //   [
 //     "03",
 //     "Deep clean",
-//     "Removable parts are removed and cleaned, with a dip tank used where appropriate.",
+//     "Removable parts are removed and cleaned as part of the deep-clean process.",
 //   ],
 //   [
 //     "04",
@@ -50,7 +50,7 @@ const steps = [
   [
     "03",
     "Deep clean",
-    "Removable parts are removed and cleaned, with a dip tank used where appropriate.",
+    "Removable parts are removed and cleaned as part of the deep-clean process.",
   ],
   [
     "04",

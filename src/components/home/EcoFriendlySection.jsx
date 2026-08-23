@@ -5,10 +5,9 @@ function EcoFriendlySection() {
       <div className="container eco-inner">
         <div>
           <span className="eyebrow">KIND TO YOUR HOME</span>
-          <h2>A deep clean without the harsh approach.</h2>
+          <h2>A thorough clean for a sparkling result.</h2>
           <p>
-            We use non-toxic and eco-friendly products as part of our
-            professional cleaning process.
+            Professional oven cleaning that tackles grease and grime with care.
           </p>
         </div>
         <div className="eco-icon">

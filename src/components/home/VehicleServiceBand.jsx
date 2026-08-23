@@ -7,7 +7,7 @@ function VehicleServiceBand() {
       <div className="vehicle-photo">
         <img
           src="/hero 2/hero for 2.png"
-          alt="Lincs Oven Cleans branded service vehicle ready to travel to local customers"
+          alt="Back To Sparkle Oven Cleaning service vehicle ready to travel to local customers"
           loading="lazy"
         />
       </div>
@@ -19,8 +19,8 @@ function VehicleServiceBand() {
           bring your oven back to life.
         </h2>
         <p>
-          Serving homes and customers across Lincolnshire with professional oven
-          cleaning wherever you need us.
+          Serving homes in Grimsby, North East Lincolnshire and surrounding
+          areas with professional oven cleaning.
         </p>
         <div className="vehicle-actions">
           <Button href={whatsappLink} variant="light">
@@ -31,8 +31,8 @@ function VehicleServiceBand() {
           </Button>
         </div>
         <div className="vehicle-locations">
-          <MapPin size={17} /> Lincoln <span /> Louth <span /> Boston <span />{" "}
-          Skegness
+          <MapPin size={17} /> Grimsby <span /> North East Lincolnshire <span />{" "}
+          Surrounding areas
         </div>
       </div>
     </section>

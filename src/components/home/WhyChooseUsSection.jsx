@@ -14,16 +14,16 @@ function WhyChooseUsSection() {
           <div className="why-badge">
             <Sparkles size={20} />
             <b>
-              Satisfaction
+              Sparkling
               <br />
-              guaranteed
+              results
             </b>
           </div>
         </div>
         <div>
           <SectionHeading
-            eyebrow="THE LINCS DIFFERENCE"
-            title="Why choose Lincs Oven Cleans?"
+            eyebrow="THE BACK TO SPARKLE DIFFERENCE"
+            title="Why choose Back To Sparkle?"
           >
             Professional cleaning. Friendly local service. Sparkling results.
           </SectionHeading>

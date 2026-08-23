@@ -5,8 +5,8 @@ function OfferSection() {
       <div className="container offer-inner">
         <div>
           <span className="offer-tag">EXCLUSIVE SAVING</span>
-          <h2>10% off for Blue Light Card holders</h2>
-          <p>Includes teachers.</p>
+          <h2>Local oven cleaning in Grimsby</h2>
+          <p>Professional cleaning for homes across North East Lincolnshire.</p>
         </div>
         <Button href="#booking" variant="light">
           Book your clean

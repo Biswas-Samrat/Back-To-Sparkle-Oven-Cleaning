@@ -14,7 +14,7 @@ function HeroVehicle() {
       <div className="vehicle-hero-image">
         <img
           src="/hero 2/hero for 2.png"
-          alt="Lincs Oven Cleans branded service vehicle ready to visit local customers"
+          alt="Back To Sparkle Oven Cleaning service vehicle ready to visit local customers"
           fetchPriority="high"
         />
       </div>
@@ -26,8 +26,8 @@ function HeroVehicle() {
           <br className="vehicle-hero-large-break" /> <em>results.</em>
         </h1>
         <p>
-          Serving customers across Lincolnshire with professional oven cleaning,
-          wherever you need us.
+          Serving Grimsby, North East Lincolnshire and surrounding areas with
+          professional oven cleaning.
         </p>
         <div className="vehicle-hero-actions">
           <Button>Book a Clean</Button>
@@ -37,10 +37,10 @@ function HeroVehicle() {
         </div>
         <div className="vehicle-proof">
           <span>
-            <MapPin size={17} /> Lincolnshire coverage
+            <MapPin size={17} /> North East Lincolnshire coverage
           </span>
           <span>
-            <ShieldCheck size={17} /> Fully insured
+            <ShieldCheck size={17} /> Local service
           </span>
           <span>
             <Sparkles size={17} /> Independent service

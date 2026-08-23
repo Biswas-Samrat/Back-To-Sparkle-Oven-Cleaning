@@ -9,7 +9,7 @@ function ReviewsSection() {
         <div className="review-intro">
           <SectionHeading
             eyebrow="KIND WORDS"
-            title="Loved by customers across Lincolnshire"
+            title="Loved by customers in Grimsby"
           >
             A few words from people who have trusted us with their ovens.
           </SectionHeading>

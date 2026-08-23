@@ -105,7 +105,7 @@
 //                 type="tel"
 //                 value={form.phone}
 //                 onChange={(event) => update("phone", event.target.value)}
-//                 placeholder="07493 989450"
+//                 placeholder="+44 7702 320923"
 //               />
 //             </label>
 //             <label>
@@ -292,7 +292,7 @@ function BookingSection() {
                 type="tel"
                 value={form.phone}
                 onChange={(event) => update("phone", event.target.value)}
-                placeholder="07493 989450"
+                placeholder="+44 7702 320923"
                 className="max-sm:w-full max-sm:min-w-0 max-sm:max-w-full"
               />
             </label>

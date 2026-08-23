@@ -10,10 +10,10 @@ function ServiceAreaSection() {
         <div className="area-copy">
           <SectionHeading
             eyebrow="LOCAL COVERAGE"
-            title="Proudly serving Lincolnshire"
+            title="Proudly serving Grimsby"
           >
-            Serving customers across Lincolnshire and surrounding areas,
-            including Lincoln, Louth, Skegness, Boston, Woodhall Spa and more.
+            Professional oven cleaning based in North East Lincolnshire and
+            surrounding areas. We come to customers in Grimsby and nearby areas.
             Not sure if we cover your postcode? Give us a call.
           </SectionHeading>
           <Button href={phoneLink}>Call {businessInfo.displayPhone}</Button>
@@ -23,7 +23,7 @@ function ServiceAreaSection() {
           <div className="map-ring ring-two" />
           <div className="map-pin">
             <MapPin size={22} fill="currentColor" />
-            <span>LINCOLNSHIRE</span>
+            <span>GRIMSBY</span>
           </div>
           {locations.map((location, index) => (
             <span className={`location-chip chip-${index}`} key={location}>

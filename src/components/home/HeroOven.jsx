@@ -48,10 +48,10 @@ function HeroOven() {
               <CircleCheck size={18} /> 100% recommended
             </span>
             <span>
-              <Star size={18} fill="currentColor" /> 212+ reviews
+              <Star size={18} fill="currentColor" /> 82 reviews
             </span>
             <span>
-              <ShieldCheck size={18} /> Fully insured
+              <ShieldCheck size={18} /> Local service
             </span>
           </div>
         </div>
@@ -60,7 +60,7 @@ function HeroOven() {
             <img
               className={`hero-carousel-image ${index === activePhoto ? "active" : ""}`}
               src={photo}
-              alt={`Professional oven cleaning result ${index + 1} by Lincs Oven Cleans`}
+              alt={`Professional oven cleaning result ${index + 1} by Back To Sparkle Oven Cleaning`}
               fetchPriority={index === 0 ? "high" : undefined}
               aria-hidden={index === activePhoto ? undefined : "true"}
               key={photo}

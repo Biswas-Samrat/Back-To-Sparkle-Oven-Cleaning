@@ -9,23 +9,23 @@ function TrustBar() {
     },
     {
       icon: Star,
-      value: "212+",
+      value: "82",
       label: "Reviews",
     },
     {
       icon: ShieldCheck,
-      value: "Fully",
-      label: "Insured",
+      value: "Local",
+      label: "Service",
     },
     {
       icon: BadgeCheck,
-      value: "Fully",
-      label: "Trained",
+      value: "Professional",
+      label: "Cleaning",
     },
     {
       icon: Leaf,
-      value: "Eco-Friendly",
-      label: "Products",
+      value: "Deep",
+      label: "Cleaning",
     },
   ];
 

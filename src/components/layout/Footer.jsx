@@ -1,4 +1,4 @@
-import { MessageCircle, Phone } from "lucide-react";
+import { Mail, MessageCircle, Phone } from "lucide-react";
 import Logo from "../common/Logo";
 import { businessInfo, phoneLink, whatsappLink } from "../../data/business";
 
@@ -10,14 +10,17 @@ function Footer() {
           <div>
             <Logo />
             <p>
-              Professional oven cleaning across Lincolnshire. Friendly service,
-              sparkling results.
+              Professional oven cleaning in Grimsby, North East Lincolnshire and
+              surrounding areas.
             </p>
           </div>
           <div>
             <span className="footer-label">CONTACT</span>
             <a href={phoneLink}>
               <Phone size={17} /> {businessInfo.displayPhone}
+            </a>
+            <a href={`mailto:${businessInfo.email}`}>
+              <Mail size={17} /> {businessInfo.email}
             </a>
             <a href={whatsappLink}>
               <MessageCircle size={17} /> Message on WhatsApp
